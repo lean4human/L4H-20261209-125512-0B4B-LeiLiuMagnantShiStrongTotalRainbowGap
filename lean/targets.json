@@ -9,5 +9,36 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-125512-0B4B-LeiLiuMagnantShiStrongTotalRainbowGap",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does there exist an infinite family $\\mathcal D$ of finite simple strongly connected digraphs such that $\\overrightarrow{\\mathrm{strc}}(D)$ is unbounded on $\\mathcal D$ while $\\max\\{\\overrightarrow{\\mathrm{src}}(D),\\overrightarrow{\\mathrm{srvc}}(D)\\}$ is uniformly bounded on $\\mathcal D$?\n\nEquivalently, does there exist an integer $B\\ge 0$ such that for every integer $M\\ge 0$ some such $D$ satisfies $\\overrightarrow{\\mathrm{src}}(D)\\le B$, $\\overrightarrow{\\mathrm{srvc}}(D)\\le B$, and $\\overrightarrow{\\mathrm{strc}}(D)>M$?",
+          "title": "Unbounded strong total rainbow connection with bounded arc and vertex parameters (Lei–Liu–Magnant–Shi, Problem 10)",
+          "value": "The question asks whether two separate rainbow geodesic guarantees can bound the cost of a single total colouring. The arc and vertex colourings may certify an ordered pair using different shortest paths."
+        },
+        "zh": {
+          "statement": "是否存在一个由有限简单强连通有向图组成的无限族 $\\mathcal D$，使 $\\overrightarrow{\\mathrm{strc}}(D)$ 在 $\\mathcal D$ 上无界，而 $\\max\\{\\overrightarrow{\\mathrm{src}}(D),\\overrightarrow{\\mathrm{srvc}}(D)\\}$ 在同一族上一致有界？\n\n等价地，是否存在整数 $B\\ge 0$，使得对每个整数 $M\\ge 0$，都有这样的有向图 $D$ 满足 $\\overrightarrow{\\mathrm{src}}(D)\\le B$、$\\overrightarrow{\\mathrm{srvc}}(D)\\le B$ 且 $\\overrightarrow{\\mathrm{strc}}(D)>M$？",
+          "title": "弧与顶点的强彩虹连通数都有界时，强总彩虹连通数能否无界（Lei–Liu–Magnant–Shi 问题 10 第二问）",
+          "value": "本题问分别保证弧异色与内部顶点异色所需的颜色数，能否约束一套总着色的用色数。两种单独的着色可对同一有序顶点对选取不同的最短路。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hui Lei",
+          "Henry Liu",
+          "Colton Magnant",
+          "Yongtang Shi"
+        ],
+        "locator": "arXiv:1701.04283v2, §2, printed and PDF p. 11, Problem 10, second question beginning “Similarly, does there exist an infinite family”. 第 2 节，印刷页码和 PDF 页码均为第 11 页，Problem 10 中以 “Similarly, does there exist an infinite family” 起首的第二问。",
+        "path": "README.md",
+        "prior_credit": "Theorem 9(a) of the same paper gives unbounded strong total rainbow connection with strong arc rainbow connection fixed at 3. Theorem 9(b) gives the corresponding separation with strong vertex rainbow connection fixed at 3. Problem 10 asks for one family with both component parameters bounded.",
+        "revision": "2753d17387a0cebf65c9755308df9ef3e48f3086",
+        "sha256": "b58707692f549b3d5e8b8d204e3c24bcc783d33ae55595eb7bf0021d32b318f8"
+      },
+      "state": "preparing",
+      "target_digest": "87a8496245bd302a274064bf554debffb47f60362726e673061c071fa7289146"
+    }
+  }
 }
